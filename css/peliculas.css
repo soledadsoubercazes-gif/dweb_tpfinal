@@ -1,0 +1,27 @@
+.parrafo {
+  display: inline-block;
+  text-align: center;
+  margin: 2%;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  a {
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease-in-out;
+    color: #ffd300;
+  }
+  a:hover {
+    text-decoration: underline #ff6a00 2px;
+  }
+
+  p {
+    margin: 15px;
+    padding: 2px;
+    text-align: center;
+  }
+}

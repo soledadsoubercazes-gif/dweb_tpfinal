@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@font-face {
+    font-family: "tipo";
+    src: url(../font/BTTF.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    height: 100vh;
+    background-color: #0f003b;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+
+}
+
+.error404 {
+    font-family: "tipo";
+    color: #FFD300;
+    width: 100%;
+    margin: 0 auto;
+    font-size: 5rem;
+    font-weight: 700;
+    display: flex;
+    margin-right: 40px;
+}
+
+.alineacion {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 0px 10px;
+}
+
+.pag {
+    font-size: 1.7rem;
+    color: #FF6A00;
+    font-weight: 700;
+   
+
+}
+
+.boton {
+    margin: 20px;
+    padding: 10px 30px;
+    font-weight: 700;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #421d58;
+    color: #FFD300;
+    transition: all 0.3s ease-in-out;
+
+}
+
+.boton:hover {
+    background-color: #cf6113; 
+    transform: scale(1.08);
+}
+
+.delorean {
+    margin-left: 250px;
+}
+
+.texto {
+    font-size: large;
+    font-weight: 500;
+}

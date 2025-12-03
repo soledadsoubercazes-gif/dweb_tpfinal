@@ -1,0 +1,11 @@
+.audio {
+  display: flex;
+  width: 300px;
+  margin: 20px 0px 0px 40px;
+  padding: 8px;
+  background: #0f003b;
+  border-radius: 10px;
+  backdrop-filter: blur(3px);
+  border: 1.5px solid #00ffff66;
+  box-shadow: 0 0 6px #00ffff80, 0 0 12px #00b4ff59;
+}

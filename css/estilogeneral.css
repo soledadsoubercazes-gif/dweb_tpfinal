@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+@font-face {
+  font-family: "tipo";
+  src: url(../font/BTTF.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f003b;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+
+  h1 {
+    text-align: center;
+    font-family: "tipo";
+    color: #ffd300;
+    margin: 2rem 0rem 0rem 1.5rem;
+  }
+
+  h2 {
+    margin: 2rem;
+    font-size: large;
+    text-align: center;
+    font-family: "tipo";
+    color: #ff6a00;
+  }
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.colorpadfooter {
+  color: #ff6a00;
+  padding: 0.3rem 2.3rem;
+  background-color: #421d58;
+}
+
+.center {
+  text-align: center;
+}
+
+header {
+  background-color: #421d58;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  nav {
+    a {
+      color: #ff6a00;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 10px;
+      margin: 20px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    a:hover {
+      text-decoration: underline yellow 2px;
+    }
+  }
+}
+
+.twocolumns {
+  display: flex;
+  align-items: center;
+  article {
+    padding: 40px;
+  }
+  .columizq {
+    flex: 1;
+    text-align: justify;
+    p {
+      margin: 2rem 0rem;
+    }
+  }
+
+  .columdr {
+    flex: 2;
+  }
+}

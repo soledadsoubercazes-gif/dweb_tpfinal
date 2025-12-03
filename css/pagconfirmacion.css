@@ -1,0 +1,36 @@
+.centradocaja {
+    max-width: 500px;
+    margin: 5rem auto;
+    padding: 2rem;
+    text-align: center;
+    background-color: #421d58;
+    border-radius: 12px;
+   }
+
+.centradocaja h1 {
+    font-family: "tipo";
+    font-size: 2rem;
+    color: #FFD300;
+    margin-bottom: 1.5rem;
+}
+
+.centradocaja p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+.volverboton {
+    display: inline-block;
+    background-color: #FF6A00;
+    padding: 0.8rem 2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 800;
+    color: #0f003b;
+    
+}
+
+.volverboton:hover {
+    background-color: #FFD300;
+}
